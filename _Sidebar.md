@@ -3,13 +3,9 @@
 - [Wiki home](https://github.com/fangyiShi/brightlane-it-support-lab/wiki)
 - [Project README](https://github.com/fangyiShi/brightlane-it-support-lab)
 
-**Build the lab**
+**Phase01**
 
-- [Host and storage](https://github.com/fangyiShi/brightlane-it-support-lab/wiki/01-Environment-Setup-and-Windows-Server#host-and-storage)
-- [VMware setup](https://github.com/fangyiShi/brightlane-it-support-lab/wiki/01-Environment-Setup-and-Windows-Server#vmware-setup)
-- [Virtual network](https://github.com/fangyiShi/brightlane-it-support-lab/wiki/01-Environment-Setup-and-Windows-Server#virtual-network)
-- [Server installation](https://github.com/fangyiShi/brightlane-it-support-lab/wiki/01-Environment-Setup-and-Windows-Server#server-installation)
-- [Addressing](https://github.com/fangyiShi/brightlane-it-support-lab/wiki/01-Environment-Setup-and-Windows-Server#network-baseline)
+- [01-Environment-Setup-and-Windows-Server](https://github.com/fangyiShi/brightlane-it-support-lab/wiki/01-Environment-Setup-and-Windows-Server)
 
 **Operate and verify**
 
