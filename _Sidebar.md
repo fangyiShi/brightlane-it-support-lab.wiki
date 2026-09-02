@@ -5,7 +5,7 @@
 
 **Phase01**
 
-- [01-Environment-Setup-and-Windows-Server](https://github.com/fangyiShi/brightlane-it-support-lab/wiki/01-Environment-Setup-and-Windows-Server)
+- [01-Environment-Setup](https://github.com/fangyiShi/brightlane-it-support-lab/wiki/01-Environment-Setup)
 
 **Operate and verify**
 
